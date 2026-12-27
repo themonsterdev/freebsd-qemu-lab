@@ -1,0 +1,9 @@
+#cloud-config
+chpasswd:
+  list: |
+    root:freebsd
+  expire: False
+ssh_pwauth: True
+runcmd:
+  - echo 'PermitRootLogin yes' >> /etc/ssh/sshd_config
+  - service sshd restart

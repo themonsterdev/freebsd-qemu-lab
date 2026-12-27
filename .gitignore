@@ -1,0 +1,10 @@
+.DS_Store
+
+cve/*
+!cve/.gitkeep
+
+images/*
+!images/base/.gitkeep
+
+logs/*
+!logs/.gitkeep

@@ -1,0 +1,124 @@
+site_name: FreeBSD on QEMU
+site_description: Documentation de l'environnement QEMU/FreeBSD pour mes recherches.
+site_author: TheMonsterDev
+repo_url: https://github.com/themonsterdev
+edit_uri: edit/1.0.0/docs/
+
+theme:
+  name: material
+  language: fr
+  features:
+    - content.action.edit
+    - content.action.view
+    - content.code.annotate
+    - content.code.copy
+    - content.code.select
+    - content.footnote.tooltips
+    # - content.tabs.link
+    - content.tooltips
+    # - header.autohide
+    # - navigation.expand
+    - navigation.footer
+    - navigation.indexes
+    # - navigation.instant
+    # - navigation.instant.prefetch
+    # - navigation.instant.progress
+    # - navigation.prune
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    # - navigation.tracking
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+    # - toc.integrate
+  
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/link
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch-off
+        name: Switch to system preference
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - attr_list
+
+plugins:
+  - search
+  - blog
+  - meta
+  - typeset
+
+nav:
+  - Accueil: index.md
+  - Installation:
+      - installation/index.md
+      - Prérequis: installation/prerequis.md
+      - Dépendances: installation/dependances.md
+      - Image FreeBSD: installation/image-freebsd.md
+      - Script setup-vm.sh: installation/setup-vm.md
+  - Configuration:
+      - configuration/index.md
+      - Cloud-init: configuration/cloud-init.md
+      - seed.iso: configuration/seed-iso.md
+      - Réseau: configuration/reseau.md
+      - Paramètres QEMU: configuration/parametres-qemu.md
+  - File Transfer:
+      - file-transfer/index.md
+      - SCP via SSH: file-transfer/scp.md
+      - virtio-9p: file-transfer/virtio-9p.md
+  - Dump Kernel:
+      - dump-kernel/index.md
+      - Depuis la VM: dump-kernel/depuis-vm.md
+      - Depuis l'hôte: dump-kernel/depuis-hote.md
+      - Vérifications: dump-kernel/verifications.md
+      - Bonnes pratiques: dump-kernel/bonnes-pratiques.md
+  - Kernel:
+      - kernel/index.md
+      - Informations de base: kernel/informations-base.md
+      - Symboles: kernel/symboles.md
+      - Modules: kernel/modules.md
+      - Debug: kernel/debug.md
+  - Userland:
+      - userland/index.md
+      - Environnement: userland/environnement.md
+      - Outils: userland/outils.md
+      - Compilation: userland/compilation.md
+      - Réseau: userland/reseau.md
+      - Bonnes pratiques: userland/bonnes-pratiques.md
