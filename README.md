@@ -41,6 +41,9 @@ La documentation complète est dans `docs/` et utilise **MkDocs Material**.
 ```bash
 # Servir la documentation en local
 python3 -m mkdocs serve
+
+# Deployer
+mkdocs gh-deploy --force
 ```
 
 Puis ouvrir `http://127.0.0.1:8000`.
