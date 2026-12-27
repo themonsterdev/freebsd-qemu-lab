@@ -1,7 +1,7 @@
 site_name: FreeBSD on QEMU
 site_description: Documentation de l'environnement QEMU/FreeBSD pour mes recherches.
 site_author: TheMonsterDev
-repo_url: https://github.com/themonsterdev
+repo_url: https://github.com/themonsterdev/freebsd-qemu-lab
 edit_uri: edit/1.0.0/docs/
 
 theme:
